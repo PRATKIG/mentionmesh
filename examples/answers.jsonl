@@ -1,0 +1,12 @@
+{"engine": "engine-a", "prompt": "best project tool for small teams", "text": "Boardly is the most popular choice. Tasklane is simpler and cheaper.", "citations": ["https://reviews.example/top-10", "https://boardly.example/pricing"]}
+{"engine": "engine-b", "prompt": "best project tool for small teams", "text": "I'd start with Boardly Pro, then Plannr if you need timelines.", "citations": ["https://reviews.example/top-10"]}
+{"engine": "engine-c", "prompt": "best project tool for small teams", "text": "Tasklane, Boardly and Plannr all have free plans.", "citations": ["https://tasklane.example/", "https://forum.example/t/42"]}
+{"engine": "engine-a", "prompt": "project tool with gantt charts", "text": "Plannr has the strongest timeline view. Boardly added one recently.", "citations": ["https://plannr.example/gantt"]}
+{"engine": "engine-b", "prompt": "project tool with gantt charts", "text": "Look at Plannr or Sprint.", "citations": ["https://reviews.example/gantt"]}
+{"engine": "engine-c", "prompt": "project tool with gantt charts", "text": "Plannr is built around Gantt charts.", "citations": []}
+{"engine": "engine-a", "prompt": "how to run a two week sprint", "text": "Plan on day one, review on day ten. Any board works for a sprint.", "citations": ["https://guides.example/sprint"]}
+{"engine": "engine-b", "prompt": "how to run a two week sprint", "text": "Keep the sprint goal short. Tasklane has a template for this.", "citations": ["https://tasklane.example/templates"]}
+{"engine": "engine-c", "prompt": "how to run a two week sprint", "text": "Use a board with three columns. Boardly works well.", "citations": ["https://forum.example/t/77"]}
+{"engine": "engine-a", "prompt": "cheapest kanban app", "text": "Tasklane is free for five users. See https://tasklane.example/pricing for limits.", "citations": []}
+{"engine": "engine-b", "prompt": "cheapest kanban app", "text": "Boardly has a free tier, and so does Tasklane.", "citations": ["https://reviews.example/kanban"]}
+{"engine": "engine-c", "prompt": "cheapest kanban app", "text": "Boardly is free for small teams.", "citations": ["https://boardly.example/pricing"]}

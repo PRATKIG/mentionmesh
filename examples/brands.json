@@ -1,0 +1,6 @@
+[
+  {"name": "Tasklane", "domain": "tasklane.example", "own": true},
+  {"name": "Boardly", "domain": "boardly.example", "aliases": ["Boardly Pro"]},
+  {"name": "Sprint", "domain": "sprint.example", "case_sensitive": true},
+  {"name": "Plannr", "domain": "plannr.example"}
+]

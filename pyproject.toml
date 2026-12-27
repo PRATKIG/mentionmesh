@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mentionmesh"
+version = "0.1.0"
+description = "AI visibility tracker: measure how often ChatGPT-style answers mention your brand, your share of voice, and which prompts competitors win. Free Python CLI, works with local models."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["ai-visibility", "share-of-voice", "brand-monitoring", "geo", "aio", "llm", "ai-visibility-tracker", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/mentionmesh"
+
+[project.scripts]
+mentionmesh = "mentionmesh.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
